@@ -1,0 +1,13 @@
+转换地址  cd "C:\Users\hfdjb\Desktop\PCT EXAMINER"
+
+pyinstaller  -w -i PCT_ico.ico main.py abstract_extractor.py article_info.py claims_cite.py claims_cite_other.py figure_extractor.py img_extractor.py related_info.py
+
+pyinstaller -w -i PCT_ico.ico  main.py abstract_extractor.py article_info.py claims_cite.py claims_cite_other1.py figure_extractor.py img_extractor.py related_info.py citation_inter.py
+
+2024.03.05
+pyinstaller -w -i PCT_ico.ico  main.py abstract_extractor.py article_info.py claims_cite.py claims_cite_other1.py figure_extractor.py img_extractor.py prompt.py related_info.py two_one_zero_i.py   two_one_zero_ii.py  two_one_zero_iii.py   two_three_seven_i.py 
+
+2025.06.11
+pyinstaller -w -i PCT_ico.ico  main.py abstract_extractor.py article_info.py claims_cite.py claims_cite_other1.py figure_extractor.py img_extractor.py prompt.py related_info.py two_one_zero_i.py   two_one_zero_ii.py  two_one_zero_iii.py   two_three_seven_i.py  prompt_check.py prompt_check_multi.py
+
+

@@ -1,0 +1,1 @@
+prompt_check1和ollama_text是用于验证的，prompt_check1运行时需在同一文件夹，ollama_text无所谓。在代码成功后可以都方式其他文件夹内，避免代码错乱
